@@ -1,0 +1,42 @@
+Copyright (c) 2026 anteyko. All rights reserved. / Все права защищены.
+
+Русский
+
+Этот репозиторий опубликован только для ознакомления с демонстрацией системы.
+
+Разрешается: открывать демонстрацию, пользоваться ею в браузере и давать на неё ссылку.
+
+Без письменного согласия правообладателя не разрешается: копировать, изменять, распространять,
+продавать, размещать у себя и использовать в работе эту программу или её части, включая
+программный код, тексты и внешний вид экранов. Права, которые даёт закон или условия GitHub
+(просмотр и создание копии репозитория внутри GitHub), этим не ограничиваются.
+
+Отдельно запрещается без письменного согласия правообладателя:
+- автоматически копировать, скачивать, зеркалировать и архивировать репозиторий и сайт;
+- воссоздавать продукт или делать его замену по этому коду, текстам, экранам и логике;
+- использовать файлы для обучения, дообучения и проверки моделей искусственного интеллекта,
+  а также для автоматического сбора и анализа текстов и данных.
+
+Демонстрация предоставляется «как есть», без гарантий. Все данные в ней вымышлены.
+
+English
+
+This repository is published only so that the demonstration can be viewed.
+
+You may open the demonstration, use it in a browser and link to it.
+
+Without the written consent of the copyright holder you may not copy, modify, distribute, sell,
+host or use in business this software or any part of it, including its code, texts and screen
+design. Rights granted by law or by the GitHub Terms of Service (viewing and forking within
+GitHub) are not affected.
+
+In particular, without the written consent of the copyright holder it is forbidden to:
+- clone, download, mirror or archive the repository or the site by automated means;
+- recreate the product or build a substitute from its code, texts, screens or logic;
+- use the files for training, fine-tuning or evaluating AI models, or for text and data mining.
+  All rights to text and data mining are expressly reserved.
+
+The demonstration is provided "as is", without warranty of any kind. All data in it is invented.
+
+Third-party components keep their own licences, see THIRD-PARTY.txt.
+Сторонние компоненты сохраняют свои лицензии, они перечислены в THIRD-PARTY.txt.

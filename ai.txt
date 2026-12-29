@@ -1,0 +1,4 @@
+# All rights reserved. The copyright holder does not allow text and data mining or AI training
+# on any file of this site or repository. See LICENSE.
+User-Agent: *
+Disallow: /
